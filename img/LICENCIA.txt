@@ -1,0 +1,3 @@
+Las ilustraciones SVG creadas para este sitio (limpieza-dental.svg, brackets.svg, consulta-mensual.svg, corona-zirconia.svg, blanqueamiento.svg, tercer-molar.svg, proceso-consulta.svg, proceso-revision.svg, proceso-procedimiento.svg, proceso-seguimiento.svg, caso-apinamiento.svg, caso-ortopedia-infantil.svg y caso-alineacion-adulta.svg) se dedican al dominio publico bajo CC0 1.0 Universal. Pueden copiarse, modificarse y reutilizarse sin atribucion.
+
+Texto legal de CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
